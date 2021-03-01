@@ -27,5 +27,3 @@ wwwordlist repository: https://github.com/Zarcolio/wwwordlist
 Last but not least we use JtR to try and crack the encrypted archive attachment. John the Ripper is an open-source secruity tool to investigate passwords.  
 Learn more about it here: https://www.openwall.com/john/ and https://github.com/openwall/john
 
-
---- CODE DESCRIPTION --- To be done ...
