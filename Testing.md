@@ -15,3 +15,6 @@ send_mail('%s@%s' % (user, host),
 To then test the mail against our or your own service you can run `rspamc < mail.eml`. Afterwards you should be able to see the logs of olefy with `journalctl -u olefy -e`.
 
 To check if your services are running you can use `systemctl status rspamd` or `systemctl status olefy`.
+
+Another Contributor also provided a short video on how he tested our project: [![asciicast](https://asciinema.org/a/muxhHlRDHWk9QOdEvZxN3UF6H.svg)](https://asciinema.org/a/muxhHlRDHWk9QOdEvZxN3UF6H)
+Credits to [Felix Bauer](https://github.com/Jack28)
